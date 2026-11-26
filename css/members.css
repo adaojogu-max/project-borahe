@@ -1,0 +1,365 @@
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: #17131F;
+    color: #F4EFF8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #222027;
+    padding: 20px;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 8px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #B9A3D6;
+}
+header h1 {
+    color: #FFFFFF;
+    text-align: center;
+    margin: 15px 0;
+    font-size: 32px;
+}
+header h1 {
+    color: #FFFFFF;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 3px;
+    margin: 20px 0 10px;
+}
+/* INTRODUCTION SECTION */
+
+.intro-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.intro-section h2 {
+    color: #5B348A;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.intro-section p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* MEMBER OPENING GALLERY */
+
+.member-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    width: 100%;
+}
+
+.member-gallery img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+}
+.member-gallery img {
+    transition: transform 0.4s ease;
+}
+
+.member-gallery img:hover {
+    transform: scale(1.02);
+}
+.early-beginnings {
+    background-color: #493956;
+    color: #F4EFF8;
+    padding: 25px;
+    border-radius: 10px;
+}
+/* NAMJOON'S CONTENT SECTIONS */
+
+.rm-page section {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 25px;
+}
+
+.rm-page section h2 {
+    color: #C5A2F0;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.rm-page section p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* HIGHLIGHTED MILESTONES */
+
+.milestones-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+}
+
+.milestone-card {
+    width: 300px;
+    background-color:  #493956;
+    border: 1px solid #9065C0;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.milestone-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.milestone-card h4 {
+    color:  #F4EFF8;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.milestone-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+/* RM ALBUM SHOWCASE */
+
+.rm-page .album-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px 20px;
+}
+
+.rm-page .album-card {
+    flex: 1;
+    min-width: 260px;
+    max-width: 360px;
+    background-color:  #493956;
+    border: 1px solid #9065C0;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rm-page .album-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.rm-page .album-card h3 {
+    color:  #F4EFF8;
+    text-align: center;
+    font-size: 21px;
+}
+
+.rm-page .album-card p {
+    line-height: 1.7;
+}
+
+.rm-page .album-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+/* THE ARTIST BEYOND BTS */
+
+.rm-page .artist-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.rm-page .artist-column {
+    flex: 1;
+    min-width: 0;
+}
+
+.rm-page .artist-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 12px;
+}
+
+.rm-page .artist-column p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.rm-page .artist-text-column h3 {
+    color: #C5A2F0;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+/* EARLY BEGINNINGS */
+
+.rm-page .beginnings-layout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.rm-page .beginnings-text {
+    flex: 1;
+}
+
+.rm-page .beginnings-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.rm-page .beginnings-image {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+/* THE ROAD TO DEBUT */
+
+.rm-page .road-debut {
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.rm-page .road-debut h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rm-page .road-debut-text {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+
+.rm-page .road-debut-text p {
+    font-size: 17px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 22px;
+}
+
+.rm-page .road-debut h3 {
+    text-align: center;
+    margin: 40px 0 25px;
+}
+
+/* DEBUT MILESTONE CARDS */
+
+.rm-page .road-debut .milestones-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.rm-page .road-debut .milestone-card {
+    flex: 1;
+    max-width: 420px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.rm-page .road-debut .milestone-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.rm-page .road-debut .milestone-card h4 {
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.rm-page .road-debut .milestone-card ul {
+    padding-left: 25px;
+    line-height: 1.8;
+}
+/* NAMJOON'S TMI */
+
+.rm-page .rm-tmi {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 25px 35px;
+}
+
+.rm-page .rm-tmi h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.rm-page .rm-tmi ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.rm-page .rm-tmi li {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #9b7bc5;
+}
+/* GENERAL MEMBER PAGE FOOTER */
+
+.site-footer {
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 60px;
+    border-top: 1px solid rgba(155, 123, 197, 0.3);
+}
+
+.site-footer p {
+    font-size: 14px;
+    color: white;
+    letter-spacing: 1px;
+    margin: 0;
+}
